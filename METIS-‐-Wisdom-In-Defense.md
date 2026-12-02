@@ -1,3 +1,7 @@
+---
+<img width="1456" height="720" alt="generated-49fe7c81" src="https://github.com/user-attachments/assets/678609fa-7804-439e-903c-73bdaebe90c9" />
+---
+
 Install, configure, and use the self-hosted METIS investigation platform.
 
 METIS brings investigations, threat hunts, asset inventory, detection engineering, and reporting into one workspace.
