@@ -1,0 +1,31 @@
+Move from aggregate trends to individual relationships, detection logic, and corroborating evidence.
+
+## Analytics
+
+Choose a date range and a view: **Overview**, **Investigations**, **Kill Chain**, **Detection Engineering**, **IPAM**, or **Correlations**. Compare like-for-like periods and check definitions before sharing a chart. Use the relevant source record to explain a change; dashboard totals may be global even when a mission is selected.
+
+![Analytics dashboard showing date and analysis views](https://raw.githubusercontent.com/dead42/METIS/6b5609994be6a355e68d35c804c6a79736c0eb5f/docs/assets/features/analytics.png)
+
+## Knowledge Graph
+
+Filter the graph by entity type and focus on a case, indicator, or asset. Expand neighbors; use **Path** to inspect a chain of connections or **Link** to record a manual relationship with context. Use **Views** to revisit a configuration, or export the view as PNG or JSON. Open the source record before treating any edge or graph path as real-world causation or attribution.
+
+![Knowledge Graph with connected demo case entities and graph controls](https://raw.githubusercontent.com/dead42/METIS/6b5609994be6a355e68d35c804c6a79736c0eb5f/docs/assets/features/knowledge-graph.png)
+
+## MITRE ATT&CK
+
+Look up a technique in **Techniques** or **Matrix View**, then pivot into mapped rules, investigations, and hunts. Compare **Coverage** with the team's detection priorities and use the watchlist for items that need follow-up. Export a Navigator layer when you need to share the mapped view. A mapped technique represents recorded coverage, not verified sensor reach or detection effectiveness.
+
+![MITRE ATT&CK matrix view for browsing tactics and techniques](https://raw.githubusercontent.com/dead42/METIS/6b5609994be6a355e68d35c804c6a79736c0eb5f/docs/assets/features/mitre.png)
+
+## Detection Engineering
+
+Filter the repository by rule format, status, severity, or technique. Inspect rule content, notes, linked cases, and version history before changing it. Validate syntax and use representative authorized data for simulation; record true- and false-positive feedback from confirmed outcomes. Bulk audit and duplicate scanning help review the catalog, but a valid or simulated rule is not automatically deployed. For distribution, use [Admin Settings → Rule Repo](https://github.com/dead42/METIS/wiki/Admin-Settings#rule-repo).
+
+![Detection Engineering repository with rule filters and audit controls](https://raw.githubusercontent.com/dead42/METIS/6b5609994be6a355e68d35c804c6a79736c0eb5f/docs/assets/features/detection-engineering.png)
+
+## Correlation Hub
+
+Start with **IOC Pivot** to inspect where an indicator was observed. Use **Campaigns**, **MITRE Heatmap**, **Asset Risk**, or **Rule Effectiveness** to prioritize follow-up. Review the underlying cases and time window before attributing related activity to a campaign. Shared infrastructure and sparse feedback can produce misleading correlations.
+
+![Correlation Hub with IOC Pivot, Campaigns, and other correlation views](https://raw.githubusercontent.com/dead42/METIS/6b5609994be6a355e68d35c804c6a79736c0eb5f/docs/assets/features/correlation-hub.png)
