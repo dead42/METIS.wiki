@@ -1,6 +1,6 @@
 **METIS documentation**
 
-- [METIS user guide](https://github.com/dead42/METIS/wiki/Home)
+- [METIS user guide](https://github.com/dead42/METIS/wiki/METIS-%E2%80%90-Wisdom-In-Defense)
 - [Install METIS](https://github.com/dead42/METIS/wiki/Install-METIS)
 - [Configure METIS](https://github.com/dead42/METIS/wiki/Configure-METIS)
 - [Admin Settings](https://github.com/dead42/METIS/wiki/Admin-Settings)

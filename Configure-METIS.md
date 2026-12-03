@@ -22,4 +22,4 @@ Open **Admin Settings** with an administrator account. For step-by-step procedur
 | **IPAM Discovery RBAC** | Review who may run discovery and which networks they are authorized to inventory. |
 | **Database**, **Session**, **Audit Log** | Set operational policies, review database health, and decide who may create or restore backups. |
 
-![METIS Admin Settings with User Management and a fictional demo account](https://raw.githubusercontent.com/dead42/METIS/6b5609994be6a355e68d35c804c6a79736c0eb5f/docs/assets/admin-settings.png)
+![METIS Admin Settings with User Management and a fictional demo account](https://raw.githubusercontent.com/dead42/METIS/bf7dc196384e8b7c08b227abef29d0ef1bb1fddf/docs/assets/admin-settings.png)

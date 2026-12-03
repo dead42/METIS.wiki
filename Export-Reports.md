@@ -6,7 +6,7 @@ Build an evidence-based report from selected cases and check its scope before sh
 2. Use PDF or Word for narrative reporting and Excel or CSV for analysis. When report AI is available for PDF or Word, generate a draft, check it against the evidence, edit it as needed, and explicitly approve it before export.
 3. For a short briefing, start with **Executive Brief**; for case detail, start with **Full Report** and remove sections that do not support the audience's decision. Use **Classification** to label the file. The label does not control who can open or redistribute it.
 
-![METIS Export Reports with demo investigations and report settings](https://raw.githubusercontent.com/dead42/METIS/6b5609994be6a355e68d35c804c6a79736c0eb5f/docs/assets/export-reports.png)
+![METIS Export Reports with demo investigations and report settings](https://raw.githubusercontent.com/dead42/METIS/bf7dc196384e8b7c08b227abef29d0ef1bb1fddf/docs/assets/export-reports.png)
 
 ## Review the evidence
 

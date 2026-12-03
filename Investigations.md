@@ -6,7 +6,7 @@ Document a security incident from initial observation to disposition, with evide
 2. Record a meaningful title, incident type, severity, assigned analyst, and description. Keep the detection time, investigation time, and time a record was entered distinct. Record the known affected systems, IOCs, and initial findings; leave unknowns explicit.
 3. Use the list to filter by status, severity, ownership, and assignment state. When an assignment is pending, the assigned analyst can accept or decline it. Acceptance establishes ownership, not that the incident was confirmed or handled.
 
-![Investigation list with case cards, filters and workspace controls](https://raw.githubusercontent.com/dead42/METIS/6b5609994be6a355e68d35c804c6a79736c0eb5f/docs/assets/features/investigations.png)
+![Investigation list with case cards, filters and workspace controls](https://raw.githubusercontent.com/dead42/METIS/bf7dc196384e8b7c08b227abef29d0ef1bb1fddf/docs/assets/features/investigations.png)
 
 ## Evidence and analysis
 
@@ -14,7 +14,15 @@ Use **Edit Details** to maintain findings, actions taken, recommendations, tags,
 
 Link relevant detection rules, hunt findings, or Intel Requests; map evidence-supported activity to ATT&CK techniques. Use IPAM matches, similar cases, and the graph as leads to validate. An attack map documents an analyst's view; it does not prove a network path. If AI is enabled, review generated triage and suggestions against primary evidence.
 
-![Investigation detail showing case actions, activity and links to related information](https://raw.githubusercontent.com/dead42/METIS/6b5609994be6a355e68d35c804c6a79736c0eb5f/docs/assets/features/investigation-detail.png)
+When AI is enabled, **Suggested AI follow-ups** appears on the case when there is something to offer. Nothing in it runs on its own:
+
+- **Refresh briefing** appears when comments or attachments were added after the last AI briefing. The new briefing is posted as a separate AI comment; earlier ones are kept.
+- **Extract IOCs** appears after you edit case text. It opens the usual preview, where you choose which indicators to apply.
+- **Draft closing summary** appears on a closed case with no closing summary. The draft is written from the case record and analyst comments only; edit it, then post it under your name.
+
+When you save edited text, METIS adds any ATT&CK technique IDs it finds in it and tells you which, so you can remove any that do not apply.
+
+![Investigation detail showing case actions, activity and links to related information](https://raw.githubusercontent.com/dead42/METIS/bf7dc196384e8b7c08b227abef29d0ef1bb1fddf/docs/assets/features/investigation-detail.png)
 
 ## Timeline and case actions
 
@@ -23,7 +31,7 @@ Link relevant detection rules, hunt findings, or Intel Requests; map evidence-su
 - **Merge Selected** takes two cases: verify which is the **Target (keep)** and which is the **Source (absorbed)**. Review validation warnings first; the source is marked merged and hidden from the default list. **Duplicate**, where available, creates another case; use a mission link instead when both workspaces should reference the same record.
 - Record the verified outcome and remaining risks before closing. Use **Generate Report** for a single-case view, or [Export Reports](https://github.com/dead42/METIS/wiki/Export-Reports) to choose one or more investigations and preview the scope.
 
-![Incident Response Timeline with event filters and recorded case events](https://raw.githubusercontent.com/dead42/METIS/6b5609994be6a355e68d35c804c6a79736c0eb5f/docs/assets/features/timeline.png)
+![Incident Response Timeline with event filters and recorded case events](https://raw.githubusercontent.com/dead42/METIS/bf7dc196384e8b7c08b227abef29d0ef1bb1fddf/docs/assets/features/timeline.png)
 
 ## Limits of an investigation
 
@@ -33,4 +41,4 @@ Link relevant detection rules, hunt findings, or Intel Requests; map evidence-su
 | Comments, attachments, and timeline events | A complete sensor log, immutable chain of custody, or proof that an unrecorded event did not occur. Follow your evidence-preservation policy. |
 | IOC matches, ATT&CK mappings, IPAM records, and linked rules | Attribution, device compromise, live telemetry, or whether a rule is deployed and effective. No match is not proof of absence. |
 | Mission membership, record links, and locks | A restricted mission does not make an already accessible case private; locks control changes, not readership. |
-| AI briefs, suggestions, and generated reports | Independent verification or new evidence. Check claims against source records and respect the report's selected scope. |
+| AI briefs, suggestions, closing-summary drafts, and generated reports | Independent verification or new evidence. Check claims against source records and respect the report's selected scope. |

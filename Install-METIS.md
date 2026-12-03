@@ -2,7 +2,7 @@ Run METIS with Docker Compose and sign in with the bootstrap administrator accou
 
 ## Prerequisites
 
-You need Git, Docker Engine with Docker Compose v2 (or Docker Desktop), access to the private METIS repository, and enough free disk space for container images, evidence files, and PostgreSQL backups. By default the frontend uses host ports `3000` (HTTPS) and `3080` (HTTP); the backend and database have no published host ports.
+You need Git, Docker Engine with Docker Compose v2 (or Docker Desktop), and enough free disk space for container images, evidence files, and PostgreSQL backups. By default the frontend uses host ports `3000` (HTTPS) and `3080` (HTTP); the backend and database have no published host ports.
 
 ## Prepare the configuration
 
